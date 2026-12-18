@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="FinTrack — acompanhe suas receitas e despesas em um só lugar." />
+    <title>FinTrack | Controle financeiro pessoal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navegação principal">
+        <a class="brand" href="#/dashboard" aria-label="FinTrack, início">
+          <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 22.5 12.2 15l4.7 4.5L27 8" /><path d="M19.5 8H27v7.5" /></svg></span>
+          <span>Fin<span class="brand-accent">Track</span></span>
+        </a>
+        <div class="nav-caption">MENU PRINCIPAL</div>
+        <nav class="main-nav" aria-label="Páginas">
+          <a class="nav-link" data-page-link="dashboard" href="#/dashboard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg><span>Dashboard</span></a>
+          <a class="nav-link" data-page-link="transactions" href="#/transactions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" /><circle cx="18" cy="17" r="2" /></svg><span>Transações</span></a>
+          <a class="nav-link" data-page-link="reports" href="#/reports"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16" /><path d="m7 15 4-4 3 2 5-6" /></svg><span>Relatórios</span></a>
+          <a class="nav-link" data-page-link="analysis" href="#/analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" /><path d="m19 16 .9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16Z" /></svg><span>Análise Inteligente</span></a>
+          <a class="nav-link" data-page-link="goals" href="#/goals"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><path d="m12 12 7-7m0 0h-4m4 0v4" /></svg><span>Metas</span></a>
+          <a class="nav-link" data-page-link="accounts" href="#/accounts"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18M7 15h4" /></svg><span>Contas e importações</span></a>
+          <a class="nav-link" data-page-link="settings" href="#/settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="m19.4 15 .1.1 1.1.9-1.5 2.6-1.3-.5a7.7 7.7 0 0 1-1.6.9l-.2 1.4h-3l-.2-1.4a7.7 7.7 0 0 1-1.6-.9l-1.3.5-1.5-2.6 1.1-.9A7.8 7.8 0 0 1 8.5 14l-1.3-.5v-3l1.3-.5c.1-.6.3-1.1.6-1.6L8 7.3l1.5-2.6 1.3.5a7.7 7.7 0 0 1 1.6-.9l.2-1.4h3l.2 1.4a7.7 7.7 0 0 1 1.6.9l1.3-.5 1.5 2.6-1.1.9c.3.5.5 1 .6 1.6l1.3.5v3l-1.3.5c0 .4-.1.8-.3 1.2Z" /></svg><span>Configurações</span></a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="privacy-note"><span class="privacy-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2" /><path d="M8 10V7a4 4 0 0 1 8 0v3" /></svg></span><p>Seus dados são armazenados na sua conta e protegidos por regras de acesso.</p></div>
+          <div class="sidebar-version">FINTRACK <span>•</span> CONTROLE PESSOAL</div>
+        </div>
+      </aside>
+
+      <nav class="mobile-bottom-nav" aria-label="Navegação inferior">
+        <a class="nav-link" data-page-link="dashboard" href="#/dashboard"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="3.5" width="7" height="7" rx="1.5" /><rect x="3.5" y="13.5" width="7" height="7" rx="1.5" /><rect x="13.5" y="13.5" width="7" height="7" rx="1.5" /></svg><span>Início</span></a>
+        <a class="nav-link" data-page-link="transactions" href="#/transactions"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" /><circle cx="18" cy="17" r="2" /></svg><span>Transações</span></a>
+        <a class="nav-link" data-page-link="reports" href="#/reports"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5m0 14h16" /><path d="m7 15 4-4 3 2 5-6" /></svg><span>Relatórios</span></a>
+        <div class="mobile-more-wrap">
+          <button class="nav-link mobile-more-button" id="mobile-more-button" type="button" aria-expanded="false" aria-controls="mobile-more-menu"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="1" /><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /></svg><span>Mais</span></button>
+          <div class="mobile-more-menu" id="mobile-more-menu" hidden>
+            <a class="nav-link" data-page-link="analysis" href="#/analysis"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z" /><path d="m19 16 .9 2.1L22 19l-2.1.9L19 22l-.9-2.1L16 19l2.1-.9L19 16Z" /></svg><span>Análise Inteligente</span></a>
+            <a class="nav-link" data-page-link="goals" href="#/goals"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><path d="m12 12 7-7m0 0h-4m4 0v4" /></svg><span>Metas</span></a>
+            <a class="nav-link" data-page-link="accounts" href="#/accounts"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 10h18M7 15h4" /></svg><span>Contas e importações</span></a>
+            <a class="nav-link" data-page-link="settings" href="#/settings"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="m19.4 15 .1.1 1.1.9-1.5 2.6-1.3-.5a7.7 7.7 0 0 1-1.6.9l-.2 1.4h-3l-.2-1.4a7.7 7.7 0 0 1-1.6-.9l-1.3.5-1.5-2.6 1.1-.9A7.8 7.8 0 0 1 8.5 14l-1.3-.5v-3l1.3-.5c.1-.6.3-1.1.6-1.6L8 7.3l1.5-2.6 1.3.5a7.7 7.7 0 0 1 1.6-.9l.2-1.4h3l.2 1.4a7.7 7.7 0 0 1 1.6.9l1.3-.5 1.5 2.6-1.1.9c.3.5.5 1 .6 1.6l1.3.5v3l-1.3.5c0 .4-.1.8-.3 1.2Z" /></svg><span>Configurações</span></a>
+          </div>
+        </div>
+      </nav>
+
+      <main class="main-content" id="app-main" hidden>
+        <header class="topbar">
+          <div class="mobile-brand" aria-label="FinTrack">Fin<span>Track</span></div>
+          <div class="page-heading"><p class="eyebrow" id="page-eyebrow">VISÃO GERAL</p><h1 id="page-title">Dashboard</h1></div>
+          <div class="topbar-actions">
+            <div class="account-summary"><span class="account-avatar" aria-hidden="true" id="account-avatar">F</span><span class="account-email" id="account-email"></span></div>
+            <button class="button button-secondary logout-button" id="logout-button" type="button">Sair</button>
+            <button class="button button-primary top-add-button" id="header-add-button" type="button" data-open-transaction><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg><span>Nova transação</span></button>
+          </div>
+        </header>
+        <p class="storage-warning" id="storage-warning" role="alert" hidden></p>
+        <p class="storage-warning auth-app-error" id="auth-app-error" role="alert" hidden></p>
+
+        <section class="app-page" id="page-dashboard" data-route="dashboard" aria-labelledby="page-title">
+          <section class="summary-grid" aria-label="Resumo financeiro">
+            <article class="summary-card balance-card"><div class="summary-top"><span class="summary-label">Saldo total</span><span class="summary-icon balance-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3.5 7.5h15a2 2 0 0 1 2 2v9h-15a2 2 0 0 1-2-2v-11a2 2 0 0 1 2-2h13" /><path d="M20.5 12h-5a2 2 0 0 0 0 4h5v-4Z" /><path d="M15.5 14h.01" /></svg></span></div><p class="summary-value" id="balance-value">—</p><p class="summary-footnote" id="balance-note">Adicione uma transação para começar</p></article>
+            <article class="summary-card"><div class="summary-top"><span class="summary-label">Receitas</span><span class="summary-icon income-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" /></svg></span></div><p class="summary-value" id="income-value">—</p><p class="summary-footnote">Total das transações registradas</p></article>
+            <article class="summary-card"><div class="summary-top"><span class="summary-label">Despesas</span><span class="summary-icon expense-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 7 17 17M17 7v10H7" /></svg></span></div><p class="summary-value" id="expense-value">—</p><p class="summary-footnote">Total das transações registradas</p></article>
+          </section>
+          <section class="content-grid dashboard-grid">
+            <article class="panel chart-panel">
+              <div class="panel-heading"><div><p class="eyebrow">ÚLTIMOS SEIS MESES</p><h2>Movimentações</h2></div></div>
+              <div class="chart-wrap"><canvas id="monthly-chart" role="img" aria-label="Gráfico de receitas e despesas dos últimos seis meses"></canvas><p class="chart-empty" id="chart-empty">Seu gráfico aparecerá aqui quando houver transações.</p></div>
+              <div class="chart-legend" aria-label="Legenda do gráfico"><span><i class="legend-dot income-dot"></i>Receitas</span><span><i class="legend-dot expense-dot"></i>Despesas</span></div>
+            </article>
+            <article class="panel transactions-panel">
+              <div class="panel-heading"><div><p class="eyebrow">VISÃO RÁPIDA</p><h2>Transações recentes</h2></div><a class="text-button" href="#/transactions">Ver todas <span aria-hidden="true">→</span></a></div>
+              <div class="transaction-list" id="dashboard-recent-list" aria-live="polite"></div>
+              <div class="transaction-empty" id="dashboard-recent-empty"><span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5Z" /><path d="M7.5 9h9m-9 4h9m-9 4h5" /></svg></span><h3>Nenhuma transação por enquanto</h3><p>Cadastre uma movimentação para ver seu resumo aqui.</p><button class="button button-secondary" type="button" data-open-transaction>Adicionar transação</button></div>
+            </article>
+          </section>
+        </section>
+
+        <section class="app-page" id="page-transactions" data-route="transactions" aria-labelledby="page-title" hidden>
+          <article class="panel transactions-panel full-panel">
+            <div class="panel-heading"><div><p class="eyebrow">MOVIMENTAÇÕES</p><h2>Histórico de transações</h2></div><button class="button button-primary" type="button" data-open-transaction><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg>Nova transação</button></div>
+            <div class="transaction-filters transaction-filter-bar" aria-label="Filtros de transações">
+              <label class="sr-only" for="filter-type">Filtrar por tipo</label><select id="filter-type"><option value="all">Todos os tipos</option><option value="income">Receitas</option><option value="expense">Despesas</option></select>
+              <label class="sr-only" for="filter-category">Filtrar por categoria</label><select id="filter-category"><option value="all">Todas as categorias</option></select>
+              <label class="sr-only" for="filter-from">Data inicial</label><input id="filter-from" type="date" aria-label="Data inicial" />
+              <label class="sr-only" for="filter-to">Data final</label><input id="filter-to" type="date" aria-label="Data final" />
+              <label class="sr-only" for="filter-search">Pesquisar transações</label><input id="filter-search" type="search" placeholder="Pesquisar descrição..." aria-label="Pesquisar transações" />
+            </div>
+            <p class="filter-empty is-hidden" id="filter-empty" aria-live="polite">Nenhuma transação corresponde aos filtros.</p>
+            <div class="transaction-list full-transaction-list" id="transaction-list" aria-live="polite"></div>
+            <div class="transaction-empty" id="transaction-empty"><span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 4.5h14a1.5 1.5 0 0 1 1.5 1.5v12a1.5 1.5 0 0 1-1.5 1.5H5A1.5 1.5 0 0 1 3.5 18V6A1.5 1.5 0 0 1 5 4.5Z" /><path d="M7.5 9h9m-9 4h9m-9 4h5" /></svg></span><h3>Nenhuma transação por enquanto</h3><p>Adicione sua primeira receita ou despesa para acompanhar suas finanças.</p><button class="button button-secondary" type="button" data-open-transaction>Adicionar transação</button></div>
+          </article>
+        </section>
+
+        <section class="app-page" id="page-reports" data-route="reports" aria-labelledby="page-title" hidden>
+          <section class="reports-grid">
+            <article class="panel report-panel report-monthly-panel">
+              <div class="panel-heading"><div><p class="eyebrow">EVOLUÇÃO FINANCEIRA</p><h2>Receitas e despesas por mês</h2></div><span class="period-label">Últimos seis meses</span></div>
+              <div class="report-chart-wrap"><canvas id="reports-monthly-chart" role="img" aria-label="Evolução mensal de receitas e despesas"></canvas></div>
+            </article>
+            <article class="panel report-panel">
+              <div class="panel-heading"><div><p class="eyebrow">DISTRIBUIÇÃO DE GASTOS</p><h2>Despesas por categoria</h2></div></div>
+              <div class="report-chart-wrap"><canvas id="reports-category-chart" role="img" aria-label="Distribuição das despesas por categoria"></canvas><p class="analysis-chart-empty is-hidden" id="reports-category-empty">Não há despesas nos últimos seis meses.</p></div>
+            </article>
+            <article class="panel report-panel">
+              <div class="panel-heading"><div><p class="eyebrow">COMPARAÇÃO</p><h2>Variação no mês</h2></div></div>
+              <p class="analysis-comparison-copy" id="reports-comparison-copy"></p>
+              <div class="report-chart-wrap report-comparison-wrap"><canvas id="reports-comparison-chart" role="img" aria-label="Comparação de receitas e despesas do mês com o período anterior"></canvas><p class="analysis-chart-empty is-hidden" id="reports-comparison-empty">Sem dados do mês anterior para comparar.</p></div>
+            </article>
+          </section>
+        </section>
+
+        <section class="app-page" id="page-analysis" data-route="analysis" aria-labelledby="page-title" hidden>
+          <section class="analysis-section">
+            <div class="analysis-header">
+              <div><p class="eyebrow">SEUS DADOS, EM CONTEXTO</p><h2>Análise Inteligente</h2><p class="analysis-intro">Cálculos baseados nas transações registradas e sugestões da IA apresentadas separadamente.</p></div>
+              <div class="analysis-run-meta"><span class="analysis-status" id="analysis-ai-status" data-state="loading">Preparando análise…</span><span class="analysis-last-run">Última análise: <time id="analysis-last-run">—</time></span></div>
+            </div>
+            <p class="analysis-confidence" id="analysis-confidence"></p>
+            <div class="analysis-summary">
+              <article class="summary-card"><p class="summary-label">Despesas no mês</p><p class="summary-value" id="analysis-current-expense">—</p><p class="summary-footnote">Valor registrado até hoje</p></article>
+              <article class="summary-card"><p class="summary-label">Renda comprometida</p><p class="summary-value" id="analysis-commitment">—</p><p class="summary-footnote">Despesas ÷ receitas registradas neste mês</p></article>
+              <article class="summary-card"><p class="summary-label">Estimativa até o fim do mês</p><p class="summary-value" id="analysis-forecast">—</p><p class="summary-footnote" id="analysis-forecast-note"></p></article>
+            </div>
+            <div class="analysis-grid">
+              <article class="panel analysis-panel"><div class="panel-heading"><div><p class="eyebrow">DESPESAS DESTE MÊS</p><h3>Gastos por categoria</h3></div></div><div class="analysis-chart-wrap"><canvas id="analysis-category-chart" role="img" aria-label="Gráfico de despesas por categoria"></canvas><p class="analysis-chart-empty is-hidden" id="analysis-category-empty">Ainda não há despesas registradas neste mês.</p></div><div class="analysis-ranking" id="analysis-category-ranking"></div></article>
+              <article class="panel analysis-panel"><div class="panel-heading"><div><p class="eyebrow">COMPARAÇÃO REAL</p><h3>Despesas entre períodos</h3></div></div><p class="analysis-comparison-copy" id="analysis-comparison"></p><div class="analysis-chart-wrap"><canvas id="analysis-comparison-chart" role="img" aria-label="Comparação de despesas com o mesmo período do mês anterior"></canvas><p class="analysis-chart-empty is-hidden" id="analysis-comparison-empty">Sem dados de despesas no período anterior para comparar.</p></div></article>
+              <article class="panel analysis-panel analysis-insight-panel"><div class="panel-heading"><div><p class="eyebrow">CÁLCULOS AUTOMÁTICOS</p><h3>O que os registros mostram</h3></div></div><ul class="analysis-list" id="analysis-facts"></ul><h4>Alertas calculados</h4><ul class="analysis-list" id="analysis-alerts"></ul></article>
+              <article class="panel analysis-panel analysis-insight-panel"><div class="panel-heading"><div><p class="eyebrow">SUGESTÕES DA IA</p><h3>Insights personalizados</h3></div></div><p class="analysis-disclaimer">Sugestões informativas baseadas em valores agregados. Não são aconselhamento de investimento nem alteram seus registros.</p><ul class="analysis-list" id="ai-insights"><li class="analysis-muted">Aguardando análise da IA.</li></ul><h4>Possíveis oportunidades de economia</h4><ul class="analysis-list" id="ai-savings"><li class="analysis-muted">Aguardando análise da IA.</li></ul><h4>Alertas</h4><ul class="analysis-list" id="ai-alerts"><li class="analysis-muted">Aguardando análise da IA.</li></ul></article>
+            </div>
+          </section>
+        </section>
+
+        <section class="app-page" id="page-goals" data-route="goals" aria-labelledby="page-title" hidden>
+          <section class="goals-layout">
+            <article class="panel goal-create-panel">
+              <div class="panel-heading"><div><p class="eyebrow">PLANEJAMENTO</p><h2>Criar uma meta financeira</h2></div></div>
+              <p class="settings-description">Acompanhe o progresso com base no saldo líquido das suas transações registradas.</p>
+              <form class="goal-form" id="goal-form">
+                <label class="field-label" for="goal-name">Nome da meta</label><input id="goal-name" name="name" type="text" maxlength="60" placeholder="Ex.: Reserva de emergência" required />
+                <label class="field-label" for="goal-target">Valor desejado</label><div class="amount-input"><span>R$</span><input id="goal-target" name="target" type="number" min="0.01" step="0.01" placeholder="0,00" required /></div>
+                <p class="form-error" id="goal-error" role="alert"></p>
+                <button class="button button-primary" type="submit">Criar meta</button>
+              </form>
+            </article>
+            <article class="panel goals-list-panel">
+              <div class="panel-heading"><div><p class="eyebrow">ACOMPANHAMENTO</p><h2>Suas metas</h2></div></div>
+              <p class="goal-balance-note" id="goal-balance-note"></p>
+              <div class="goals-list" id="goals-list" aria-live="polite"></div>
+              <div class="goal-empty" id="goal-empty"><span class="empty-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" /><circle cx="12" cy="12" r="4.5" /><path d="m12 12 7-7m0 0h-4m4 0v4" /></svg></span><h3>Nenhuma meta criada</h3><p>Crie uma meta para acompanhar seu progresso.</p></div>
+            </article>
+          </section>
+        </section>
+
+        <section class="app-page" id="page-accounts" data-route="accounts" aria-labelledby="page-title" hidden>
+          <section class="accounts-layout">
+            <article class="panel import-panel">
+              <div class="panel-heading"><div><p class="eyebrow">IMPORTAÇÃO SEGURA</p><h2>Importar extrato</h2></div><span class="period-label">OFX ou CSV · até 5 MB</span></div>
+              <p class="settings-description">O arquivo é processado temporariamente no servidor. Nenhuma movimentação será salva até você confirmar.</p>
+              <label class="statement-dropzone" id="statement-dropzone" for="statement-file">
+                <input id="statement-file" type="file" accept=".ofx,.csv,text/csv,application/x-ofx" />
+                <span class="statement-dropzone-icon" aria-hidden="true">↑</span>
+                <strong>Escolha um extrato ou arraste o arquivo até aqui</strong>
+                <span>Formatos aceitos: OFX e CSV. O arquivo não será armazenado.</span>
+              </label>
+              <p class="import-status" id="import-status" role="status" aria-live="polite"></p>
+              <div class="csv-mapping panel-inset" id="csv-mapping" hidden>
+                <div><p class="eyebrow">ASSOCIAR COLUNAS</p><h3>Revise os campos do CSV</h3></div>
+                <p class="settings-description">Não identificamos automaticamente todas as colunas. Selecione os campos correspondentes.</p>
+                <div class="mapping-grid">
+                  <label class="field-label" for="map-date">Data</label><select id="map-date"></select>
+                  <label class="field-label" for="map-description">Descrição</label><select id="map-description"></select>
+                  <label class="field-label" for="map-amount">Valor</label><select id="map-amount"></select>
+                  <label class="field-label" for="map-type">Tipo (opcional)</label><select id="map-type"><option value="">Não informado</option></select>
+                </div>
+                <button class="button button-secondary" id="apply-csv-mapping" type="button">Ler CSV com estas colunas</button>
+              </div>
+              <div class="import-review" id="import-review" hidden>
+                <div class="import-file-summary">
+                  <div><p class="eyebrow">PRÉ-VISUALIZAÇÃO</p><h3 id="import-file-name"></h3></div>
+                  <p id="import-file-meta"></p>
+                </div>
+                <div class="import-options">
+                  <label class="field-label" for="import-account">Conta de destino <span aria-hidden="true">*</span></label>
+                  <select id="import-account" required><option value="">Selecione uma conta</option></select>
+                </div>
+                <div class="import-counts" id="import-counts" aria-live="polite"></div>
+                <p class="import-category-help">Categoria é opcional. Se deixar em branco, a transação será registrada como “Outros”.</p>
+                <div class="import-table-wrap">
+                  <table class="import-table">
+                    <thead><tr><th>Data</th><th>Descrição</th><th>Valor</th><th>Tipo</th><th>Categoria</th><th>Situação</th></tr></thead>
+                    <tbody id="import-preview-rows"></tbody>
+                  </table>
+                </div>
+                <p class="import-readiness" id="import-readiness" role="status" aria-live="polite"></p>
+                <p class="form-error" id="import-error" role="alert"></p>
+                <div class="import-actions">
+                  <button class="button button-secondary" id="cancel-import" type="button">Cancelar</button>
+                  <button class="button button-primary" id="confirm-import" type="button" aria-describedby="import-readiness" disabled>Confirmar importação</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="panel account-create-panel">
+              <div class="panel-heading"><div><p class="eyebrow">ORGANIZAÇÃO</p><h2>Contas financeiras</h2></div></div>
+              <p class="settings-description">Cadastre somente um nome para identificar onde o extrato pertence. Não informe número completo de conta nem senha bancária.</p>
+              <form class="account-form" id="account-form">
+                <label class="field-label" for="account-name">Nome da conta</label><input id="account-name" name="name" maxlength="60" required placeholder="Ex.: Conta principal" />
+                <label class="field-label" for="account-institution">Instituição</label><input id="account-institution" name="institution" maxlength="80" required placeholder="Ex.: Meu banco" />
+                <label class="field-label" for="account-type">Tipo</label><select id="account-type" name="type" required><option value="checking">Conta corrente</option><option value="savings">Poupança</option><option value="credit">Cartão de crédito</option><option value="cash">Dinheiro</option><option value="other">Outra</option></select>
+                <label class="field-label" for="account-identifier">Identificação opcional</label><input id="account-identifier" name="identifier" maxlength="40" placeholder="Ex.: final 1234" />
+                <button class="button button-secondary" type="submit">Adicionar conta</button>
+              </form>
+              <div class="account-list" id="account-list" aria-live="polite"></div>
+            </article>
+          </section>
+          <article class="panel import-history-panel">
+            <div class="panel-heading"><div><p class="eyebrow">ATIVIDADE</p><h2>Histórico de importações</h2></div></div>
+            <div class="import-history-list" id="import-history-list" aria-live="polite"></div>
+            <p class="import-history-empty" id="import-history-empty">As importações concluídas aparecerão aqui.</p>
+          </article>
+
+          <article class="panel custom-category-panel">
+            <div class="panel-heading"><div><p class="eyebrow">CATEGORIZAÇÃO</p><h2>Categorias personalizadas</h2></div></div>
+            <p class="settings-description">Crie categorias para transações importadas. As categorias sugeridas automaticamente usam as opções padrão do FinTrack.</p>
+            <form class="custom-category-form" id="custom-category-form">
+              <label class="field-label" for="custom-category-name">Nome da categoria</label><input id="custom-category-name" name="name" maxlength="40" required />
+              <label class="field-label" for="custom-category-type">Tipo</label><select id="custom-category-type" name="type"><option value="expense">Despesa</option><option value="income">Receita</option></select>
+              <button class="button button-secondary" type="submit">Adicionar categoria</button>
+            </form>
+            <div class="custom-category-list" id="custom-category-list"></div>
+          </article>
+        </section>
+
+        <section class="app-page" id="page-settings" data-route="settings" aria-labelledby="page-title" hidden>
+          <section class="settings-grid">
+            <article class="panel settings-panel">
+              <div class="panel-heading"><div><p class="eyebrow">DADOS DA CONTA</p><h2>Gerenciamento dos dados</h2></div></div>
+              <p class="settings-description">Transações e metas desta conta são armazenadas no Firestore, em um espaço associado ao seu usuário. Registros antigos deste navegador não são importados automaticamente.</p>
+              <div class="settings-stat"><span>Transações registradas</span><strong id="settings-transaction-count">0</strong></div>
+              <div class="settings-stat"><span>Metas cadastradas</span><strong id="settings-goal-count">0</strong></div>
+              <div class="settings-actions"><button class="button button-secondary" id="export-data-button" type="button">Exportar dados da conta</button><button class="button button-secondary" id="export-legacy-data-button" type="button">Exportar registros antigos deste navegador</button><button class="button button-danger" id="clear-data-button" type="button">Excluir todos os dados da conta</button></div>
+              <p class="settings-feedback" id="settings-feedback" role="status"></p>
+            </article>
+          </section>
+        </section>
+
+        <footer class="page-footer"><span>FinTrack</span><span>Dados da conta protegidos por autenticação Firebase e regras do Firestore.</span></footer>
+      </main>
+    </div>
+    <div class="auth-guard-loading" id="auth-guard-loading" role="status" aria-live="polite">
+      <span class="auth-spinner is-visible" aria-hidden="true"></span>
+      <p>Verificando sua sessão segura…</p>
+    </div>
+
+    <dialog class="transaction-dialog" id="transaction-dialog" aria-labelledby="dialog-title">
+      <form class="transaction-form" id="transaction-form">
+        <div class="dialog-heading"><div><p class="eyebrow" id="dialog-eyebrow">NOVA MOVIMENTAÇÃO</p><h2 id="dialog-title">Adicionar transação</h2></div><button class="icon-button" type="button" data-close-dialog aria-label="Fechar">×</button></div>
+        <label class="field-label" for="transaction-description">Descrição</label><input id="transaction-description" name="description" type="text" maxlength="160" placeholder="Ex.: Conta de luz" required />
+        <label class="field-label" for="transaction-amount">Valor</label><div class="amount-input"><span>R$</span><input id="transaction-amount" name="amount" type="number" min="0.01" step="0.01" placeholder="0,00" required /></div>
+        <label class="field-label" for="transaction-type">Tipo</label><select id="transaction-type" name="type" required><option value="income">Receita</option><option value="expense">Despesa</option></select>
+        <label class="field-label" for="transaction-category">Categoria</label><select id="transaction-category" name="category" required></select>
+        <label class="field-label" for="transaction-date">Data</label><input id="transaction-date" name="date" type="date" required />
+        <p class="form-error" id="form-error" role="alert"></p>
+        <div class="dialog-actions"><button class="button button-secondary" type="button" data-close-dialog>Cancelar</button><button class="button button-primary" type="submit">Salvar transação</button></div>
+      </form>
+    </dialog>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

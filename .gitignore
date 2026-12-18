@@ -1,0 +1,21 @@
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Credenciais Firebase
+*service-account*.json
+firebase-adminsdk-*.json
+
+# Chaves privadas
+*.pem
+*.key
+
+# Arquivos do sistema
+.DS_Store

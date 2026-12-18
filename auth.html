@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Entre ou crie sua conta FinTrack." />
+    <meta name="theme-color" content="#101820" />
+    <title>Acesse sua conta | FinTrack</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="auth-body">
+    <main class="auth-layout">
+      <a class="brand auth-brand" href="/auth.html#/login" aria-label="FinTrack, entrar">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M5 22.5 12.2 15l4.7 4.5L27 8" /><path d="M19.5 8H27v7.5" /></svg></span>
+        <span>Fin<span class="brand-accent">Track</span></span>
+      </a>
+      <section class="auth-card" aria-labelledby="auth-title">
+        <div class="auth-card-heading">
+          <p class="eyebrow">SUAS FINANÇAS, COM CLAREZA</p>
+          <h1 id="auth-title">Bem-vindo ao FinTrack</h1>
+          <p class="auth-subtitle" id="auth-subtitle">Acesse sua conta para continuar</p>
+        </div>
+        <p class="auth-message" id="auth-message" role="alert" aria-live="assertive" hidden></p>
+
+        <form class="auth-form" id="login-form" data-auth-page="login" novalidate>
+          <label class="field-label" for="login-email">E-mail <span aria-hidden="true">*</span></label>
+          <input id="login-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-required="true" />
+          <label class="field-label" for="login-password">Senha <span aria-hidden="true">*</span></label>
+          <div class="auth-password-field">
+            <input id="login-password" name="password" type="password" autocomplete="current-password" required aria-required="true" />
+            <button class="password-toggle" type="button" data-toggle-password="login-password" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+          </div>
+          <div class="auth-row"><a class="auth-link" href="#/recover">Esqueceu sua senha?</a></div>
+          <button class="button button-primary auth-submit" type="submit"><span data-idle-label>Entrar</span><span class="auth-spinner" aria-hidden="true"></span></button>
+          <p class="auth-switch">Não tem uma conta? <a class="auth-link" href="#/register">Criar conta</a></p>
+          <div class="auth-divider"><span>OU</span></div>
+          <button class="button button-google" type="button" data-google-sign-in>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z" transform="translate(0 6)" /><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.76 7.18l7.73 6C44.42 38.05 46.98 31.9 46.98 24.55Z" transform="translate(0 0)" /><path fill="#FBBC05" d="M10.53 28.41a14.36 14.36 0 0 1 0-8.82l-7.98-6.2a23.96 23.96 0 0 0 0 21.22l7.98-6.2Z" transform="translate(0 0)" /><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.91-5.8l-7.73-6c-2.14 1.44-4.89 2.3-8.18 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.2C6.51 42.62 14.62 48 24 48Z" transform="translate(0 0)" /></svg>
+            Continuar com Google
+          </button>
+        </form>
+
+        <form class="auth-form" id="register-form" data-auth-page="register" hidden novalidate>
+          <label class="field-label" for="register-name">Nome completo <span aria-hidden="true">*</span></label>
+          <input id="register-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-required="true" />
+          <label class="field-label" for="register-email">E-mail <span aria-hidden="true">*</span></label>
+          <input id="register-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-required="true" />
+          <label class="field-label" for="register-password">Senha <span aria-hidden="true">*</span></label>
+          <div class="auth-password-field">
+            <input id="register-password" name="password" type="password" autocomplete="new-password" minlength="6" required aria-required="true" />
+            <button class="password-toggle" type="button" data-toggle-password="register-password" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+          </div>
+          <label class="field-label" for="register-confirm-password">Confirme a senha <span aria-hidden="true">*</span></label>
+          <div class="auth-password-field">
+            <input id="register-confirm-password" name="confirmPassword" type="password" autocomplete="new-password" minlength="6" required aria-required="true" />
+            <button class="password-toggle" type="button" data-toggle-password="register-confirm-password" aria-label="Mostrar senha" aria-pressed="false">Mostrar</button>
+          </div>
+          <button class="button button-primary auth-submit" type="submit"><span data-idle-label>Criar conta</span><span class="auth-spinner" aria-hidden="true"></span></button>
+          <div class="auth-divider"><span>OU</span></div>
+          <button class="button button-google" type="button" data-google-sign-in>
+            <svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5Z" transform="translate(0 6)" /><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.76 7.18l7.73 6C44.42 38.05 46.98 31.9 46.98 24.55Z" /><path fill="#FBBC05" d="M10.53 28.41a14.36 14.36 0 0 1 0-8.82l-7.98-6.2a23.96 23.96 0 0 0 0 21.22l7.98-6.2Z" /><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.91-5.8l-7.73-6c-2.14 1.44-4.89 2.3-8.18 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.2C6.51 42.62 14.62 48 24 48Z" /></svg>
+            Cadastrar com Google
+          </button>
+          <p class="auth-switch">Já tem uma conta? <a class="auth-link" href="#/login">Entrar</a></p>
+        </form>
+
+        <form class="auth-form" id="recover-form" data-auth-page="recover" hidden novalidate>
+          <p class="auth-form-intro">Informe seu e-mail e enviaremos instruções para redefinir sua senha, se houver uma conta associada.</p>
+          <label class="field-label" for="recover-email">E-mail <span aria-hidden="true">*</span></label>
+          <input id="recover-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-required="true" />
+          <button class="button button-primary auth-submit" type="submit"><span data-idle-label>Enviar link de recuperação</span><span class="auth-spinner" aria-hidden="true"></span></button>
+          <p class="auth-switch"><a class="auth-link" href="#/login">Voltar para o login</a></p>
+        </form>
+      </section>
+      <p class="auth-privacy">Sua conta é protegida pelo Firebase Authentication.</p>
+    </main>
+    <script type="module" src="js/auth-app.js"></script>
+  </body>
+</html>
